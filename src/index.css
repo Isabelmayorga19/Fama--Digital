@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.public-site {
+  padding-top: 80px;
+}
+
+.public-site body {
+  background-color: #ffffff;
+  color: #333333;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+}
+
+.public-site h1,
+.public-site h2,
+.public-site h3 {
+  color: #b41e1e;
+  font-weight: 700;
+}
+
+.public-site button {
+  background-color: #b41e1e;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.public-site button:hover {
+  background-color: #8e1818;
+  transform: scale(1.03);
+}
+
+.public-site .section-box {
+  background-color: #f8f8f8;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+  margin: 1.5rem auto;
+}
+
+.public-site img {
+  max-width: 180px;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.public-site .animate-fadeIn {
+  animation: fadeIn 1s ease-out;
+}
