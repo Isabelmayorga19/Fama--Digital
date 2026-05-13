@@ -12,7 +12,7 @@ import AdminProductos from "./admin/pages/AdminProductos";
 
 import AdminFacturas from "./admin/pages/AdminFacturas";
 
-import "./app.css";
+import "./App.css";
 
 export default function App() {
   const location = useLocation();

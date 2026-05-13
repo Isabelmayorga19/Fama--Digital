@@ -266,13 +266,6 @@ nav {
   color: #ffb4b4;
 }
 
-.home-description {
-  max-width: 720px;
-  margin: 0 auto 30px;
-  color: #f8eeee;
-  font-size: 1.1rem;
-  line-height: 1.8;
-}
 
 .home-buttons {
   display: flex;
@@ -280,6 +273,13 @@ nav {
   gap: 14px;
   flex-wrap: wrap;
   margin-bottom: 34px;
+}
+.home-description {
+  max-width: 720px;
+  margin: 0 auto 30px;
+  color: #f8eeee;
+  font-size: 1.1rem;
+  line-height: 1.8;
 }
 
 .home-btn {
