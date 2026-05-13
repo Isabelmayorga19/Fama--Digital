@@ -9,9 +9,10 @@ import Facturacion from "./pages/Facturacion";
 import AdminLogin from "./admin/pages/AdminLogin";
 import AdminDashboard from "./admin/pages/AdminDashboard";
 import AdminProductos from "./admin/pages/AdminProductos";
+
 import AdminFacturas from "./admin/pages/AdminFacturas";
 
-import "./App.css";
+import "./app.css";
 
 export default function App() {
   const location = useLocation();
